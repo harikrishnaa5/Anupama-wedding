@@ -59,6 +59,13 @@ const wedding = {
     { type: 'video', src: '/videos/VID-20261116-WA0073.mp4' },
     { type: 'video', src: '/videos/video2.MOV' },
     { type: 'image', src: '/images/ai-cam.jpg' },
+    { type: 'image', src: '/images/memory1.jpeg' },
+    { type: 'image', src: '/images/memory2.jpeg' },
+    { type: 'image', src: '/images/memory3.jpeg' },
+    { type: 'image', src: '/images/memory4.jpeg' },
+    { type: 'image', src: '/images/memory5.png' },
+    { type: 'image', src: '/images/memory6.jpeg' },
+    { type: 'image', src: '/images/memory7.jpeg' },
   ],
 
   music: {

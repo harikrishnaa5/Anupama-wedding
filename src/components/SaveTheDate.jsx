@@ -157,13 +157,13 @@ function MomentsCarousel({ items, couple }) {
 
   return (
     <Reveal delay={1} variant="reveal-scale" className="mx-auto mt-10 w-full max-w-md md:mt-12 md:max-w-xs">
-      <div ref={sectionRef} className="relative border border-champagne/30 bg-black">
+      <div ref={sectionRef} className="relative border border-champagne/30 bg-white">
         {isVideo ? (
           <video
             key={current.src}
             ref={videoRef}
             src={current.src}
-            className="aspect-[9/16] w-full bg-black object-contain"
+            className="aspect-[9/16] w-full bg-white object-contain"
             loop
             controls
             controlsList="nodownload noremoteplayback"
@@ -178,7 +178,7 @@ function MomentsCarousel({ items, couple }) {
             key={current.src}
             src={current.src}
             alt={label}
-            className="aspect-[9/16] w-full bg-black object-contain"
+            className="aspect-[9/16] w-full bg-white object-contain"
             loading="lazy"
             decoding="async"
             draggable={false}
