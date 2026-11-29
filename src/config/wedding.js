@@ -66,6 +66,9 @@ const wedding = {
     { type: 'image', src: '/images/memory5.png' },
     { type: 'image', src: '/images/memory6.jpeg' },
     { type: 'image', src: '/images/memory7.jpeg' },
+    { type: 'image', src: '/images/memory8.jpeg' },
+    { type: 'image', src: '/images/memory9.jpeg' },
+    { type: 'image', src: '/images/memory10.jpeg' },
   ],
 
   music: {
@@ -78,8 +81,8 @@ const wedding = {
     title: 'Amal Raj weds Anupama — Wedding Invitation',
     description:
       'You are invited to celebrate the wedding of Amal Raj & Anupama. Save the date and join us for a beautiful beginning.',
-    url: '',
-    image: '/og-image.svg',
+    url: 'https://anupama-wedding.vercel.app/',
+    image: 'https://anupama-wedding.vercel.app/og-image.jpg',
   },
 }
 
