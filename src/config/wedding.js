@@ -82,7 +82,7 @@ const wedding = {
     description:
       'You are invited to celebrate the wedding of Amal Raj & Anupama. Save the date and join us for a beautiful beginning.',
     url: 'https://amalraj-weds-anupama.vercel.app/',
-    image: 'https://amalraj-weds-anupama.vercel.app/og-image.jpg',
+    image: 'https://amalraj-weds-anupama.vercel.app/og-image.jpg?v=2',
   },
 }
 
