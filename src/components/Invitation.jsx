@@ -61,11 +61,11 @@ export default function Invitation() {
           <OrnamentDivider className="text-champagne" />
 
           {saveTheDate && (
-            <div className="mx-auto mt-14 w-full max-w-[245px] sm:max-w-[285px] md:max-w-[375px]">
+            <div className="mx-auto mt-14 w-full sm:max-w-[285px] md:max-w-[375px]">
               <img
                 src={saveTheDate}
                 alt={`Save the date — ${displayDate.date} ${displayDate.month} ${displayDate.year}`}
-                className="h-auto w-full bg-transparent object-contain"
+                className="block h-auto w-full max-w-none bg-transparent object-contain"
                 loading="lazy"
                 decoding="async"
                 draggable={false}
