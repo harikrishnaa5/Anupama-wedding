@@ -81,8 +81,8 @@ const wedding = {
     title: 'Amal Raj weds Anupama — Wedding Invitation',
     description:
       'You are invited to celebrate the wedding of Amal Raj & Anupama. Save the date and join us for a beautiful beginning.',
-    url: 'https://anupama-wedding.vercel.app/',
-    image: 'https://anupama-wedding.vercel.app/og-image.jpg',
+    url: 'https://amalraj-weds-anupama.vercel.app/',
+    image: 'https://amalraj-weds-anupama.vercel.app/og-image.jpg',
   },
 }
 
