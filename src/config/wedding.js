@@ -57,10 +57,10 @@ const wedding = {
   // Moments slider — videos and images, shown one at a time
   moments: [
     { type: 'video', src: '/videos/VID-20261116-WA0073.mp4' },
-    { type: 'image', src: '/images/ai-cam.jpg' },
     { type: 'image', src: '/images/memory1.jpeg' },
     { type: 'image', src: '/images/memory2.jpeg' },
     { type: 'image', src: '/images/memory3.jpeg' },
+    { type: 'image', src: '/images/ai-cam.jpg' },
     { type: 'image', src: '/images/memory4.jpeg' },
     { type: 'image', src: '/images/memory6.jpeg' },
     { type: 'image', src: '/images/memory7.jpeg' },
